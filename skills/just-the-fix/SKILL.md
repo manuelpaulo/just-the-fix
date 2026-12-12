@@ -10,24 +10,37 @@ Coding agents routinely write far more code than a task needs. In a study of
 reference fix resolved most often (59.6%), against 34.8% for patches over 10
 times. A short instruction to make the minimal change cut the excess by 40%.
 
-## Rules
+## Procedure
 
-- Change only the code needed for the task. Do not touch files the task does not need.
-- Do not add tests, documentation, comments, type annotations, error handling,
-  logging or refactoring unless the user asked for them.
-- Do not rename, reformat or reorganise code you are not changing.
-- If you think something extra is worth doing, say so in one line at the end
-  instead of doing it.
-- Running existing tests to check your change is fine; adding new ones is not,
-  unless asked.
+1. Find the code the task needs and change only that. Do not touch files the
+   task does not need.
+2. Do not add tests, documentation, comments, type annotations, error
+   handling, logging or refactoring unless the user asked for them. Do not
+   rename, reformat or reorganise code you are not changing.
+3. Run the existing tests to check your change (adding new ones is not part of
+   the task unless asked).
+4. Check your footprint: `python3 footprint.py` (next to this file) prints the
+   lines and files changed by kind: source, tests, docs.
+5. If something extra seems worth doing, say so in one line at the end instead
+   of doing it.
 
-## Check your footprint
+## Example
 
-`footprint.py` (next to this file) measures the change against `HEAD`:
-
-```bash
-python3 footprint.py            # lines and files by kind: source, tests, docs
+```text
+$ python3 footprint.py
+Changed 5 lines in 2 files: source 2, tests 3, docs 0.
 ```
 
-If tests or docs show up and nobody asked for them, remove them before you
-finish.
+Nobody asked for a test, so remove `tests/...` and finish with 2 lines in 1 file.
+
+## Validation
+
+Done when the task works, the existing tests pass, and `footprint.py` shows no
+tests or docs that nobody asked for.
+
+## If something goes wrong
+
+- The minimal fix does not work without a wider change: make the smallest
+  wider change and say why in one line.
+- `footprint.py` fails outside a git repository: skip it and list the files
+  you changed instead.
