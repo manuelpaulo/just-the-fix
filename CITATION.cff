@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "just-the-fix"
+authors:
+  - name: "manuelpaulo"
+repository-code: "https://github.com/manuelpaulo/just-the-fix"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It"
+  authors:
+    - family-names: Desai
+      given-names: Jay
+    - family-names: Wu
+      given-names: Fanyou
+    - family-names: Sengamedu
+      given-names: Srinivasan H.
+  journal: "arXiv preprint arXiv:2612.04613"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.04613"

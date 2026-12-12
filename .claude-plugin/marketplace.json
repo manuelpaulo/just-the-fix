@@ -1,0 +1,6 @@
+{
+  "name": "just-the-fix",
+  "owner": { "name": "manuelpaulo" },
+  "description": "Stop your coding agent from over-engineering (arXiv:2612.04613).",
+  "plugins": [ { "name": "just-the-fix", "source": "./", "description": "Ask for the minimal change, measure the footprint." } ]
+}

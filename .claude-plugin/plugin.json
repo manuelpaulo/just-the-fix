@@ -1,0 +1,11 @@
+{
+  "name": "just-the-fix",
+  "version": "0.1.0",
+  "description": "Stop your coding agent from over-engineering: asks for the minimal change at the start of every session (no unrequested tests, docs, refactoring) and measures a diff's footprint. Implements arXiv:2612.04613, where this cut over-engineering 40% without hurting resolution.",
+  "author": { "name": "manuelpaulo" },
+  "homepage": "https://github.com/manuelpaulo/just-the-fix",
+  "repository": "https://github.com/manuelpaulo/just-the-fix",
+  "license": "MIT",
+  "keywords": ["claude-code", "hooks", "over-engineering", "code-quality", "swe-bench", "agent-skills"],
+  "icon": ".claude-plugin/icon.png"
+}

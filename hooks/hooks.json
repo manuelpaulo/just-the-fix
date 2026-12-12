@@ -1,0 +1,12 @@
+{
+  "description": "just-the-fix: ask for the minimal change at the start of every session (arXiv:2612.04613)",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/minimal_change.py\"", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}
