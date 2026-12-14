@@ -6,6 +6,32 @@
 
 **Your coding agent writes too much code. Ask it for the minimal change, and measure the footprint.**
 
+## In plain words
+
+**The problem.** Ask an AI coding assistant to fix one small bug and it often
+does much more: extra tests, comments, reorganised code, things nobody asked
+for.
+
+**Why it matters.** Bigger changes are harder to review and more likely to
+break something. The paper found that the smallest fixes worked best, and that
+simply asking for the minimal change cut the extra work by 40% without fixing
+fewer bugs.
+
+**What this repo does.** It tells the assistant, at the start of every
+session, to make the smallest change that solves the problem. It also comes
+with a tool that measures how big a change is, split into code, tests and
+documentation.
+
+**What we saw.** On a one-line bug, Claude Haiku without it changed 5 lines in
+2 files and added an unrequested test every time. With it, 2 lines in 1 file
+and no extra test, and it fixed the bug every time either way.
+
+**Who it is for.** People who want AI fixes they can review quickly. If you do
+want tests or refactors, just ask for them; it only stops the ones you didn't
+ask for.
+
+## For developers
+
 Coding agents add tests, docs, comments, type hints, error handling and
 refactors nobody asked for. *Don't Over-Engineer It* (Desai, Wu and Sengamedu,
 [arXiv:2612.04613](https://arxiv.org/abs/2612.04613)) measured this on
